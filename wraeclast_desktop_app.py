@@ -115,4 +115,5 @@ HTML_TEMPLATE = Template("\n".join([
     '  </div>',
     '  <script>',
     '    window.__WRAECLAST_GEMINI_KEY__ = $key_js;',
-    '    window.__WRAECLAST_HOTKEY__ = $hotkey
+    '    window.__WRAECLAST_HOTKEY__ = $hotkey_js;',
+    '    window.__WRAECLAST_HOTKEY_STATUS__ = $status_js;',
